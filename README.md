@@ -36,6 +36,9 @@
     <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
   </a>
 </div>
-<img width="576" height="325" alt="tenor(1)" src="https://github.com/user-attachments/assets/1ec54b97-49d1-49a5-8642-c29fe98e11b1" />
+</div>
+<div align="center">
+  <img width="576" height="925" alt="tenor(1)" src="https://github.com/user-attachments/assets/1ec54b97-49d1-49a5-8642-c29fe98e11b1" />
+</div>
 
 ###
