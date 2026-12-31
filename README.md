@@ -1,3 +1,4 @@
+<img width="576" height="325" alt="tenor" src="https://github.com/user-attachments/assets/97f966a5-f20b-4976-9a0a-82f331ba803d" />
 <h1 data-importer="text" align="center">Welcome, glad to see you! (●'◡'●)</h1>
 
 ###
