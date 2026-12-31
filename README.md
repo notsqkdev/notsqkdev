@@ -37,7 +37,7 @@
   </a>
 </div>
 <div align="center">
-  <img width="600" alt="tenor(1)" src="https://github.com/user-attachments/assets/1ec54b97-49d1-49a5-8642-c29fe98e11b1" />
+  <img width="600" alt="tenor(1)" src="https://github.com/user-attachments/assets/1ec54b97-49d1-49a5-8642-c29fe98e11b1" style="border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.4);" />
 </div>
 
 ###
